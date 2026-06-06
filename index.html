@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BudgetFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>💰 BudgetFlow</h1>
+                <p>Controla tus ingresos y gastos de forma simple.</p>
+            </div>
+
+            <button id="themeBtn">🌙</button>
+        </header>
+
+        <section class="balance-card">
+            <h3>Saldo Actual</h3>
+            <h2 id="balance">$0</h2>
+
+            <div class="summary">
+                <div class="income-box">
+                    <span>Ingresos</span>
+                    <strong id="income">+$0</strong>
+                </div>
+
+                <div class="expense-box">
+                    <span>Gastos</span>
+                    <strong id="expense">-$0</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-card">
+
+            <h3>Nuevo Movimiento</h3>
+
+            <input
+                type="text"
+                id="description"
+                placeholder="Descripción"
+            >
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="Valor"
+            >
+
+            <select id="type">
+                <option value="income">Ingreso</option>
+                <option value="expense">Gasto</option>
+            </select>
+
+            <button id="addBtn">
+                Agregar Movimiento
+            </button>
+
+        </section>
+
+        <section class="chart-card">
+            <canvas id="myChart"></canvas>
+        </section>
+
+        <section class="history-card">
+
+            <div class="history-title">
+                <h3>Historial</h3>
+                <button id="clearBtn">Limpiar Todo</button>
+            </div>
+
+            <ul id="transactions"></ul>
+
+        </section>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
